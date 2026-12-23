@@ -1,7 +1,7 @@
 {
   "updatedAt": {
-    "iso": "2026-12-22T19:54:56.923467-05:00",
-    "display": "Last Updated: 7:54PM on 12/22"
+    "iso": "2026-12-23T01:50:27.869860-05:00",
+    "display": "Last Updated: 1:50AM on 12/23"
   },
   "split": {
     "queue": 420,
@@ -16,17 +16,17 @@
       "current": {
         "tier": "PLATINUM",
         "division": "II",
-        "lp": 67,
-        "wins": 42,
-        "losses": 46,
-        "games": 88,
-        "winrate": 0.4772727272727273
+        "lp": 71,
+        "wins": 44,
+        "losses": 48,
+        "games": 92,
+        "winrate": 0.4782608695652174
       },
       "leagueRecord": {
-        "wins": 42,
-        "losses": 46,
-        "games": 88,
-        "winrate": 0.4772727272727273
+        "wins": 44,
+        "losses": 48,
+        "games": 92,
+        "winrate": 0.4782608695652174
       },
       "peak": {
         "tier": "PLATINUM",
@@ -370,6 +370,12 @@
           "tier": "PLATINUM",
           "division": "II",
           "lp": 67
+        },
+        {
+          "ts": 1798008626,
+          "tier": "PLATINUM",
+          "division": "II",
+          "lp": 71
         }
       ],
       "matchesSeen": [
@@ -463,7 +469,11 @@
         "NA1_5665961165",
         "NA1_5665966144",
         "NA1_5691393858",
-        "NA1_5691429070"
+        "NA1_5691429070",
+        "NA1_5703833975",
+        "NA1_5703849573",
+        "NA1_5703898921",
+        "NA1_5703919546"
       ],
       "pendingMatchIds": [
         "NA1_5519311148"
@@ -474,13 +484,13 @@
       },
       "stats": {
         "splitMatchIdsFound": 0,
-        "splitMatchesProcessed": 91,
+        "splitMatchesProcessed": 95,
         "splitBackfillRemaining": 0,
-        "totalPlaytimeSeconds": 172792,
-        "totalPlaytimeHMS": "47:59:52",
-        "games": 91,
-        "wins": 44,
-        "losses": 47,
+        "totalPlaytimeSeconds": 180739,
+        "totalPlaytimeHMS": "50:12:19",
+        "games": 95,
+        "wins": 46,
+        "losses": 49,
         "winrate": null,
         "champions": {
           "142": {
@@ -496,10 +506,10 @@
             "playtimeSeconds": 4162
           },
           "35": {
-            "games": 54,
-            "wins": 28,
-            "losses": 26,
-            "playtimeSeconds": 101145
+            "games": 58,
+            "wins": 30,
+            "losses": 28,
+            "playtimeSeconds": 109092
           },
           "113": {
             "games": 3,
@@ -523,7 +533,7 @@
         "mostPlayedChampionId": "35",
         "highestWinrateChampionId": "35",
         "lowestWinrateChampionId": "238",
-        "highestWinrateChampionWR": 0.5185185185185185,
+        "highestWinrateChampionWR": 0.5172413793103449,
         "lowestWinrateChampionWR": 0.42857142857142855,
         "avgLpGainPerWin": -1.3529411764705883,
         "avgLpLossPerLoss": 18.928571428571427,
